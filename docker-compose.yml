@@ -1,0 +1,15 @@
+services:
+  nexus-ems:
+    build: .
+    image: nexus-ems:latest
+    container_name: nexus-ems
+    ports:
+      - "8501:8501"
+    environment:
+      NEXUS_DB_PATH: /data/nexus_india.db
+    volumes:
+      - nexus_data:/data
+    restart: unless-stopped
+
+volumes:
+  nexus_data:
