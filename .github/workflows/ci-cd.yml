@@ -1,5 +1,5 @@
 
-name: NexSearch CI/CD Pipeline
+name: NEXUS-EMS CI/CD Pipeline
 
 on:
   push:

@@ -1,7 +1,7 @@
 # Nexus EMS – Employee Management System
 
-Streamlit + SQLite workforce portal (login/registration, employee CRUD, payroll dashboard).
-Default demo login: `admin` / `admin123`.
+![CI](https://github.com/varadpatil72/NEXUS-EMS-Dev/actions/workflows/ci-cd.yml/badge.svg)
+Streamlit + SQLite workforce portal (login/registration, employee CRUD, payroll dashboard).Default demo login: `admin` / `admin123`.
 
 ## Project layout
 
